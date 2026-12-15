@@ -9,6 +9,8 @@ To run the code type `python main.py (log_file).py`
 
 To see all the commands go check `commands.txt`
 
+Make sure to install GeoIP2 library suing `pip install geoip2`
+
 You can save the report in a .css, .html, .json or .txt
 
 any problems lmk
