@@ -1,4 +1,3 @@
-"""Detection rules. Tune the thresholds to match your environment."""
 import re
 from collections import defaultdict
 from dataclasses import dataclass
@@ -31,7 +30,7 @@ class Finding:
 
 
 def _burst(events, threshold, window):
-    """True if `threshold` events fall inside any `window` (events sorted)."""
+# hi
     return any(events[i + threshold - 1].time - events[i].time <= window
                for i in range(len(events) - threshold + 1))
 
