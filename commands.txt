@@ -1,0 +1,39 @@
+BASIC RUNS
+python main.py sample.log
+python main.py auth.log
+python main.py access.log
+python main.py auth.log access.log
+python main.py auth.log.2.gz
+python main.py --help
+ 
+SAVE A REPORT
+python main.py auth.log --out report.html
+python main.py auth.log --out report.json
+python main.py auth.log --out report.csv
+python main.py auth.log --out report.txt
+ 
+TUNING
+python main.py auth.log --threshold 10
+python main.py auth.log --window 10
+python main.py auth.log --threshold 3 --window 2
+ 
+IGNORE TRUSTED IPS (repeat --ignore for more than one)
+python main.py auth.log --ignore 192.168.1.0/24
+python main.py auth.log --ignore 192.168.1.0/24 --ignore 203.0.113.9
+ 
+WITH LOCATION LOOKUP
+python main.py auth.log --geoip GeoLite2-City.mmdb
+ 
+EVERYTHING TOGETHER
+python main.py auth.log access.log --geoip GeoLite2-City.mmdb --ignore 192.168.1.0/24 --threshold 5 --window 5 --out report.html
+ 
+READING SYSTEM LOGS ON LINUX
+sudo python3 main.py /var/log/auth.log
+sudo python3 main.py /var/log/nginx/access.log
+sudo python3 main.py /var/log/apache2/access.log
+sudo cp /var/log/auth.log ./auth.log && sudo chown $USER auth.log
+ 
+Replace path/to/loganalyzer and the log filenames with your own.
+If a log is in another folder, give the full path.
+
+
