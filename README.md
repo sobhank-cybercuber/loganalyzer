@@ -13,6 +13,10 @@ You can save the report in a .css, .html, .json or .txt
 
 any problems lmk
 
+ps. I added 2 logs so people can test it out
+
+I will try and add support for diff logs like Windows Event Managaer
+
 # COPYRIGHT SOBHAN K 2026
 
 # THIS CODE IS PROTECTED BY THE GNU GENERAL PUBLIC LICENSE v3.0
