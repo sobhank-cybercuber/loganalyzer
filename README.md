@@ -5,7 +5,7 @@ Made this to technically cheat in HackTheBox labs lol
 
 There are some bugs but it wont affect the code that much
 
-To run the code type `python main.py (log_file).py`
+To run the code type `python main.py (log_file).log`
 
 To see all the commands go check `commands.txt`
 
